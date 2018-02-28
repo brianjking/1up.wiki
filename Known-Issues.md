@@ -11,3 +11,4 @@
     * $9.70 instead of $8.00
 * Switch Packs
     * Still working on adding & configuring.
+    * ~~Zilents~~ (in progress)
