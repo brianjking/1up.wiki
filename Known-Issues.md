@@ -9,3 +9,5 @@
     * Client request from Pete. Still working on this...
 * TKL Kits show wrong price for crosshatch standoffs
     * $9.70 instead of $8.00
+* Switch Packs
+    * Still working on adding & configuring.
