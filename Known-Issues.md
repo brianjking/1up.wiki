@@ -9,6 +9,5 @@
     * Client request from Pete. Still working on this...
 * TKL Kits show wrong price for crosshatch standoffs
     * $9.70 instead of $8.00
-* Switch Packs
-    * Still working on adding & configuring.
-    * ~~Zilents~~ (in progress)
+* Gateron Clear Top Switch - 92 Pack Bundle
+    * Right now it's charging $32.20 instead of $32
