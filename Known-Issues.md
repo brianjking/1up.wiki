@@ -11,5 +11,5 @@
     * $9.70 instead of $8.00
 * [Gateron Clear Top Switch - 92 Pack Bundle](https://www.brianjking.me/shop/switches/gateron-clear-top-switch-packs-92-switch-bundle/)
     * Right now it's charging $32.20 instead of $32
-* Cherry MX Switch Packs
+* [Cherry MX Switch Packs](https://www.pivotaltracker.com/story/show/156055021)
     * How to handle clear switches being different price.
