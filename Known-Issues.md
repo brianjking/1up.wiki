@@ -5,8 +5,9 @@
 * [Algolia search shows products that should be hidden from search & catalog](https://www.pivotaltracker.com/story/show/155570069)
 * [Lube 1ml vs 2 x 1ml](https://www.pivotaltracker.com/story/show/155573828)
     * Right now lube shows as being available in 1 or 2ml vials. Needs to pull 2 x 1ml vials from inventory and display accordingly as there isn't a 2ml vial option from 1upkeyboards
-* [Custom sorting of shop categories in sidebar](https://www.pivotaltracker.com/story/show/155574789)
-    * Client request from Pete. Still working on this...
+* ~~[Custom sorting of shop categories in sidebar](https://www.pivotaltracker.com/story/show/155574789)~~
+    * Resolved.
+[Imgur](https://i.imgur.com/X7LmYGM.png)
 * TKL Kits show wrong price for crosshatch standoffs
     * $9.70 instead of $8.00
 * [Gateron Clear Top Switch - 92 Pack Bundle](https://www.brianjking.me/shop/switches/gateron-clear-top-switch-packs-92-switch-bundle/)
