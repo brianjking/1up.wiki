@@ -14,4 +14,6 @@
     * 92 Switch bundle is $49.68 instead of $50 for brown/red/black/blue switches
         * [Now showing $49.99](https://www.brianjking.me/shop/switches/cherry-mx-switch-packs/)
     * ~~92 Switch bundle is $78.20 instead of $78 for cherry mx clears~~
-* Kailh Speed Switch 92 pack pricing (check on this)
+* Kailh Speed Switch Pack Pricing
+    * 65 pack
+    * 92 pack
