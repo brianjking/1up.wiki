@@ -1,6 +1,6 @@
 * [Spacing issues on composite products](https://www.pivotaltracker.com/story/show/154887433)
     * Reported by Pete 
-* ~~[JD40 Kits have the wrong price displayed for the Crosshatch Standoffs]~~(https://www.pivotaltracker.com/story/show/155569725)
+* ~~[JD40 Kits have the wrong price displayed for the Crosshatch Standoffs](https://www.pivotaltracker.com/story/show/155569725)~~
     * [Resolved](https://www.brianjking.me/shop/keyboard-kits/diy-jd40-2-plate-stainless-steel-v2-stickerbomb-kit/)
 * [Algolia search shows products that should be hidden from search & catalog](https://www.pivotaltracker.com/story/show/155570069)
 * [Lube 1ml vs 2 x 1ml](https://www.pivotaltracker.com/story/show/155573828)
