@@ -8,9 +8,7 @@
 * [Cherry MX Switch Packs 92 switch bundle prices](https://www.pivotaltracker.com/story/show/156056561)
     * 92 Switch bundle is $49.68 instead of $50 for brown/red/black/blue switches
         * [Now showing $49.99](https://www.brianjking.me/shop/switches/cherry-mx-switch-packs/) instead of $50.00
-* [Kailh Speed Switch Pack Pricing](https://www.brianjking.me/shop/switches/kailh-speed-switches-packs/)
-    * 65 pack - Charging $25.99 instead of $26.00
-    * 92 pack - Charging $32.01 instead of $32.00
+
 
 
 ## Resolved
@@ -22,3 +20,6 @@
 * ~~[Custom sorting of shop categories in sidebar](https://www.pivotaltracker.com/story/show/155574789)~~
 * ~~[Gateron Clear Top Switch - 92 Pack Bundle](https://www.brianjking.me/shop/switches/gateron-clear-top-switch-packs-92-switch-bundle/)~~
 * ~~[Spacing issues on composite products](https://www.pivotaltracker.com/story/show/154887433)~~
+* ~~[Kailh Speed Switch Pack Pricing](https://www.brianjking.me/shop/switches/kailh-speed-switches-packs/)~~
+    * ~~65 pack - Charging $25.99 instead of $26.00~~
+    * ~~92 pack - Charging $32.01 instead of $32.00~~
