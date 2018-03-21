@@ -5,9 +5,7 @@
     * Right now lube shows as being available in 1 or 2ml vials. Needs to pull 2 x 1ml vials from inventory and display accordingly as there isn't a 2ml vial option from 1upkeyboards
 * TKL Kits show wrong price for crosshatch standoffs
     * $9.70 instead of $8.00
-* [Cherry MX Switch Packs 92 switch bundle prices](https://www.pivotaltracker.com/story/show/156056561)
-    * 92 Switch bundle is $49.68 instead of $50 for brown/red/black/blue switches
-        * [Now showing $49.99](https://www.brianjking.me/shop/switches/cherry-mx-switch-packs/) instead of $50.00
+
 
 
 
@@ -23,3 +21,6 @@
 * ~~[Kailh Speed Switch Pack Pricing](https://www.brianjking.me/shop/switches/kailh-speed-switches-packs/)~~
     * ~~65 pack - Charging $25.99 instead of $26.00~~
     * ~~92 pack - Charging $32.01 instead of $32.00~~
+* ~~[Cherry MX Switch Packs 92 switch bundle prices](https://www.pivotaltracker.com/story/show/156056561)~~
+    * ~~92 Switch bundle is $49.68 instead of $50 for brown/red/black/blue switches~~
+        * ~~[Now showing $49.99](https://www.brianjking.me/shop/switches/cherry-mx-switch-packs/) instead of $50.00~~
