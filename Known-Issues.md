@@ -3,9 +3,6 @@
 * [Algolia search shows products that should be hidden from search & catalog](https://www.pivotaltracker.com/story/show/155570069)
 * [Lube 1ml vs 2 x 1ml](https://www.pivotaltracker.com/story/show/155573828)
     * Right now lube shows as being available in 1 or 2ml vials. Needs to pull 2 x 1ml vials from inventory and display accordingly as there isn't a 2ml vial option from 1upkeyboards
-* TKL Kits show wrong price for crosshatch standoffs
-    * $9.70 instead of $8.00
-
 
 
 
@@ -25,3 +22,6 @@
 * ~~[Cherry MX Switch Packs 92 switch bundle prices](https://www.pivotaltracker.com/story/show/156056561)~~
     * ~~92 Switch bundle is $49.68 instead of $50 for brown/red/black/blue switches~~
         * ~~[Now showing $49.99](https://www.brianjking.me/shop/switches/cherry-mx-switch-packs/) instead of $50.00~~
+* ~~TKL Kits show wrong price for crosshatch standoffs~~
+    * https://www.brianjking.me/product-category/keyboard-kits/diy-87up-keyboard-kits/
+    * TKL Kits now show correct price for crosshatch standoffs.
