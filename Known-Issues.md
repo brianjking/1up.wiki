@@ -11,9 +11,10 @@
 
 ## Resolved
 
-* ~~[JD40 Kits have the wrong price displayed for the Crosshatch Standoffs](https://www.pivotaltracker.com/story/show/155569725)~~
-    * [Resolved](https://www.brianjking.me/shop/keyboard-kits/diy-jd40-2-plate-stainless-steel-v2-stickerbomb-kit/)
-* [Cherry Clear MX Switch Packs 92 switch bundle prices](https://www.pivotaltracker.com/story/show/156056561)
+* ~~[JD40 Kits have the wrong price displayed for the Crosshatch Standoffs]~~
+~~(https://www.pivotaltracker.com/story/show/155569725)~~
+    * ~~[Resolved](https://www.brianjking.me/shop/keyboard-kits/diy-jd40-2-plate-stainless-steel-v2-stickerbomb-kit/)~~
+* ~~[Cherry Clear MX Switch Packs 92 switch bundle prices](https://www.pivotaltracker.com/story/show/156056561)~~
     * ~~92 Switch bundle is $78.20 instead of $78 for cherry mx clears~~
 * ~~[Custom sorting of shop categories in sidebar](https://www.pivotaltracker.com/story/show/155574789)~~
 * ~~[Gateron Clear Top Switch - 92 Pack Bundle](https://www.brianjking.me/shop/switches/gateron-clear-top-switch-packs-92-switch-bundle/)~~
