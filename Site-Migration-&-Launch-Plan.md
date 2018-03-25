@@ -1,1 +1,9 @@
 # Site Migration & Launch Plan
+
+* [Final sync of customer accounts from Magento to WooCommerce](https://www.pivotaltracker.com/story/show/155950156)
+    * [Remove external MySQL DB access](https://www.pivotaltracker.com/story/show/153111081)
+* Full site/account backup of 1upkeyboards.com Magento site data via cPanel.
+    * Provide to Pete/Steph for archive on their local machines or cloud storage accordingly.
+* [Update inventory alert email address in WooCommerce](https://www.pivotaltracker.com/story/show/153430710)
+* [301 Redirects for 1upkeyboards.com/instructions.html to relevant instructions page in WordPress](https://www.pivotaltracker.com/story/show/154316145)
+* 
