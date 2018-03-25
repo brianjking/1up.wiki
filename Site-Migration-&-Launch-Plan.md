@@ -6,4 +6,5 @@
     * Provide to Pete/Steph for archive on their local machines or cloud storage accordingly.
 * [Update inventory alert email address in WooCommerce](https://www.pivotaltracker.com/story/show/153430710)
 * [301 Redirects for 1upkeyboards.com/instructions.html to relevant instructions page in WordPress](https://www.pivotaltracker.com/story/show/154316145)
-* 
+* [Connect WooCommerce to clients PayPal account for processing transactions]
+* Connect WooCommerce to clients PayPal for purchasing shipping labels
