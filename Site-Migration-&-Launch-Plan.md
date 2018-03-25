@@ -8,3 +8,4 @@
 * [301 Redirects for 1upkeyboards.com/instructions.html to relevant instructions page in WordPress](https://www.pivotaltracker.com/story/show/154316145)
 * [Connect WooCommerce to clients PayPal account for processing transactions]
 * Connect WooCommerce to clients PayPal for purchasing shipping labels
+* Change WordPress DB table prefix from `wp_`
