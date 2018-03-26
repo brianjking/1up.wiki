@@ -9,3 +9,6 @@
 * [Connect WooCommerce to clients PayPal account for processing transactions]
 * Connect WooCommerce to clients PayPal for purchasing shipping labels
 * Change WordPress DB table prefix from `wp_`
+* [Setup real cronjob for wp_cron once site is launched](https://www.pivotaltracker.com/story/show/155480049)
+    * Disable `wp_cron` in `wp-config.php`
+    * Setup real cron for calling to `wp_cron` via a more logical and efficient manner than how WP would handle this by default.
