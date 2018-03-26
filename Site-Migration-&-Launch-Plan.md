@@ -4,7 +4,6 @@
     * [Remove external MySQL DB access](https://www.pivotaltracker.com/story/show/153111081)
 * Full site/account backup of 1upkeyboards.com Magento site data via cPanel.
     * Provide to Pete/Steph for archive on their local machines or cloud storage accordingly.
-* [Update inventory alert email address in WooCommerce](https://www.pivotaltracker.com/story/show/153430710)
 * [301 Redirects for 1upkeyboards.com/instructions.html to relevant instructions page in WordPress](https://www.pivotaltracker.com/story/show/154316145)
 * [Connect WooCommerce to clients PayPal account for processing transactions]
 * Connect WooCommerce to clients PayPal for purchasing shipping labels
@@ -12,3 +11,8 @@
 * [Setup real cronjob for wp_cron once site is launched](https://www.pivotaltracker.com/story/show/155480049)
     * Disable `wp_cron` in `wp-config.php`
     * Setup real cron for calling to `wp_cron` via a more logical and efficient manner than how WP would handle this by default.
+
+
+## Completed Items
+
+* ~~[Update inventory alert email address in WooCommerce](https://www.pivotaltracker.com/story/show/153430710)~~
