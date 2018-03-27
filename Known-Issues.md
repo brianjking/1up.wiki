@@ -2,7 +2,6 @@
 
 * Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u
 * Set stabilizers composites to be absolute pricing.
-* Brass Universal 60%
 * Carbon Fiber Universal 60%
 
 
@@ -41,3 +40,4 @@
     * TKL Kits now show correct price for crosshatch standoffs.
 * ~~Switch packs for Sweet 16~~
 * Set lets in TKL kits to be using Absolute pricing for the composite.
+* ~~Brass Universal 60%~~
