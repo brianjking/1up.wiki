@@ -11,6 +11,8 @@
 * [Setup real cronjob for wp_cron once site is launched](https://www.pivotaltracker.com/story/show/155480049)
     * Disable `wp_cron` in `wp-config.php`
     * Setup real cron for calling to `wp_cron` via a more logical and efficient manner than how WP would handle this by default.
+* Test PHP 7.1 conflicts
+* [Allow Search Engine Crawling](https://www.brianjking.me/wp-admin/options-reading.php)
 
 
 ## Completed Items
