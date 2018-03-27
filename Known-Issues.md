@@ -1,7 +1,7 @@
 ## Reported via Google Doc
 
 * Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u
-* 
+* Set stabilizers composites to be absolute pricing.
 
 
 ## In Progress
