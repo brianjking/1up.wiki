@@ -3,7 +3,6 @@
 * [Algolia search shows products that should be hidden from search & catalog](https://www.pivotaltracker.com/story/show/155570069)
 * [Lube 1ml vs 2 x 1ml](https://www.pivotaltracker.com/story/show/155573828)
     * Right now lube shows as being available in 1 or 2ml vials. Needs to pull 2 x 1ml vials from inventory and display accordingly as there isn't a 2ml vial option from 1upkeyboards
-* Switch packs for Sweet 16
 
 
 ## Resolved
@@ -25,3 +24,4 @@
 * ~~TKL Kits show wrong price for crosshatch standoffs~~
     * https://www.brianjking.me/product-category/keyboard-kits/diy-87up-keyboard-kits/
     * TKL Kits now show correct price for crosshatch standoffs.
+* ~~Switch packs for Sweet 16~~
