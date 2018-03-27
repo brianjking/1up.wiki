@@ -1,3 +1,9 @@
+## Reported via Google Doc
+
+* Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u
+* 
+
+
 ## In Progress
 
 * [Algolia search shows products that should be hidden from search & catalog](https://www.pivotaltracker.com/story/show/155570069)
@@ -25,3 +31,4 @@
     * https://www.brianjking.me/product-category/keyboard-kits/diy-87up-keyboard-kits/
     * TKL Kits now show correct price for crosshatch standoffs.
 * ~~Switch packs for Sweet 16~~
+* Set lets in TKL kits to be using Absolute pricing for the composite.
