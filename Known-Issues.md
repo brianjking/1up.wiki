@@ -2,8 +2,8 @@
 
 * Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u
 * Set stabilizers composites to be absolute pricing.
-* Carbon Fiber Universal 60%
-
+* Blue CF 60%
+* LJD61up SS Universal 60%
 
 * https://www.brianjking.me/shop/usb-cables/diy-cable-kits/diy-no-solder-usb-cable-kit-multicolor/
      * Missing additional pictures.
@@ -39,5 +39,6 @@
     * https://www.brianjking.me/product-category/keyboard-kits/diy-87up-keyboard-kits/
     * TKL Kits now show correct price for crosshatch standoffs.
 * ~~Switch packs for Sweet 16~~
-* Set lets in TKL kits to be using Absolute pricing for the composite.
+* ~~Set lets in TKL kits to be using Absolute pricing for the composite.~~
 * ~~Brass Universal 60%~~
+* ~~Carbon Fiber Universal 60%~~
