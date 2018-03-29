@@ -12,7 +12,6 @@
 * [Setup real cronjob for wp_cron once site is launched](https://www.pivotaltracker.com/story/show/155480049)
     * Disable `wp_cron` in `wp-config.php`
     * Setup real cron for calling to `wp_cron` via a more logical and efficient manner than how WP would handle this by default.
-* [Test for PHP 7.1 conflicts](https://www.pivotaltracker.com/story/show/156315000)
 * [Allow Search Engine Crawling](https://www.brianjking.me/wp-admin/options-reading.php)
 * Header image for PayPal Express Checkout logo `(750x90)`
 * Logo image for PayPal express checkout logo `(190x60)` 
@@ -21,3 +20,4 @@
 ## Completed Items
 
 * ~~[Update inventory alert email address in WooCommerce](https://www.pivotaltracker.com/story/show/153430710)~~
+* ~~[Test for PHP 7.1 conflicts](https://www.pivotaltracker.com/story/show/156315000)~~
