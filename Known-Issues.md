@@ -42,4 +42,7 @@
 * ~~Brass Universal 60%~~
 * ~~Carbon Fiber Universal 60%~~
 * ~~Blue CF 60%~~
-
+* ~~Add category for made to order sleeves as per client request~~
+* ~~Update menu with category for made to order sleeves category as per client request~~
+* ~~Hide all **SALE** badges on products as per client request. Any additional tweaks to this will have to be addressed in phase 2.~~
+* 
