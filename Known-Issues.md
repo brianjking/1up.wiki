@@ -46,3 +46,5 @@
 * ~~Update menu with category for made to order sleeves category as per client request~~
 * ~~Hide all **SALE** badges on products as per client request. Any additional tweaks to this will have to be addressed in phase 2.~~
 * ~~Delete 2nd pro micro~~
+* ~~Topre to mx slider updates as per client request.~~
+* ~~Make LEDs function as product bundles instead of composite.~~
