@@ -10,6 +10,8 @@
      * Should inlcude patch to show your selection
      * Same for all cable kits, it appears.
 
+* Combine DIY USB No-Solder Solid & Multicolors into 1 product
+* Combine DIY USB Solder Solid & Multicolors into 1 product
 
 ## In Progress
 
