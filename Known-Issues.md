@@ -4,13 +4,8 @@
 * Set stabilizers composites to be absolute pricing.
 * LJD61up SS Universal 60%
 
-* https://www.brianjking.me/shop/usb-cables/diy-cable-kits/diy-no-solder-usb-cable-kit-multicolor/
-     * Missing additional pictures.
-     * Paracord Sheathing Multi Colors
-     * Should inlcude patch to show your selection
-     * Same for all cable kits, it appears.
+   
 
-* Combine DIY USB Solder Solid & Multicolors into 1 product
 
 ## In Progress
 
@@ -50,3 +45,4 @@
 * ~~Topre to mx slider updates as per client request.~~
 * ~~Make LEDs function as product bundles instead of composite.~~
 * ~~Combine DIY USB No-Solder Solid & Multicolors into 1 product~~
+* ~~Combine DIY USB Solder Solid & Multicolors into 1 product~~
