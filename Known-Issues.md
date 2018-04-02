@@ -2,7 +2,7 @@
 
 * Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u
 * Set stabilizers composites to be absolute pricing.
-* LJD61up SS Universal 60%
+
 
    
 
@@ -46,3 +46,4 @@
 * ~~Make LEDs function as product bundles instead of composite.~~
 * ~~Combine DIY USB No-Solder Solid & Multicolors into 1 product~~
 * ~~Combine DIY USB Solder Solid & Multicolors into 1 product~~
+* [LJD61up SS Universal 60%](https://www.brianjking.me/shop/keyboard-kits/diy-universal-60-keyboard-kit-ss/)
