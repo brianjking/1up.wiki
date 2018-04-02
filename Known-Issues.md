@@ -1,7 +1,6 @@
 ## Reported via Google Doc
 
-* Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u
-* Set stabilizers composites to be absolute pricing.
+
 
 
    
@@ -47,3 +46,5 @@
 * ~~Combine DIY USB No-Solder Solid & Multicolors into 1 product~~
 * ~~Combine DIY USB Solder Solid & Multicolors into 1 product~~
 * [LJD61up SS Universal 60%](https://www.brianjking.me/shop/keyboard-kits/diy-universal-60-keyboard-kit-ss/)
+* ~~Stabilizers in TKL kits need to use 6.25u w/ no choice for 7u~~
+* ~~Set stabilizers composites to be absolute pricing.~~
