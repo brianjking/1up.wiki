@@ -21,3 +21,4 @@
 * ~~[Update inventory alert email address in WooCommerce](https://www.pivotaltracker.com/story/show/153430710)~~
 * ~~[Test for PHP 7.1 conflicts](https://www.pivotaltracker.com/story/show/156315000)~~
 * ~~[Connect WooCommerce to clients PayPal account for processing transactions](https://www.brianjking.me/wp-admin/admin.php?page=wc-settings&tab=checkout&section=ppec_paypal)~~
+* ~~[Use Google Apps for Sending Email](https://www.pivotaltracker.com/story/show/155480006)~~
