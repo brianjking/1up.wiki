@@ -14,7 +14,8 @@
 * [Allow Search Engine Crawling](https://www.brianjking.me/wp-admin/options-reading.php)
 * Header image for PayPal Express Checkout logo `(750x90)`
 * Logo image for PayPal express checkout logo `(190x60)` 
-
+* Add Google Analytics Tracking ID
+* Pete to load [package sizes](https://www.brianjking.me/wp-admin/admin.php?page=wc-settings&tab=shipping&section=package-settings) to WooCommerce admin.
 
 ## Completed Items
 
