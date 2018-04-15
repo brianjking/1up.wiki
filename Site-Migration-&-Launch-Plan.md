@@ -16,6 +16,7 @@
 * Logo image for PayPal express checkout logo `(190x60)` 
 * Add Google Analytics Tracking ID
 * Pete to load [package sizes](https://www.brianjking.me/wp-admin/admin.php?page=wc-settings&tab=shipping&section=package-settings) to WooCommerce admin.
+* Final documentation [handover](https://github.com/brianjking/1upkeyboard-docs/)
 
 ## Completed Items
 
