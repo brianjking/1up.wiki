@@ -16,7 +16,6 @@
 * Logo image for PayPal express checkout logo `(190x60)` 
 * Add Google Analytics Tracking ID
 * Pete to load [package sizes](https://www.brianjking.me/wp-admin/admin.php?page=wc-settings&tab=shipping&section=package-settings) to WooCommerce admin.
-* Final documentation [handover](https://github.com/brianjking/1upkeyboard-docs/)
 
 ## Completed Items
 
@@ -24,3 +23,4 @@
 * ~~[Test for PHP 7.1 conflicts](https://www.pivotaltracker.com/story/show/156315000)~~
 * ~~[Connect WooCommerce to clients PayPal account for processing transactions](https://www.brianjking.me/wp-admin/admin.php?page=wc-settings&tab=checkout&section=ppec_paypal)~~
 * ~~[Use Google Apps for Sending Email](https://www.pivotaltracker.com/story/show/155480006)~~
+* ~~Final documentation [handover](https://github.com/brianjking/1upkeyboard-docs/)~~
