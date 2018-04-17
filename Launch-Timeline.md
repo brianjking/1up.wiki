@@ -23,6 +23,5 @@
 * Brian - Setup real cronjob in 1upkeyboards.com siteground for handling WP-Cron activities instead of utilizing the inferior method built into WordPress.
 * Brian - Enable search engine indexing in WordPress/WooCommerce
 * Brian - Add Google Analytics tracking ID # (Pete to send)
-* Brian - Enable SiteGround Supercacher 
-* 
+* Brian - Enable SiteGround Supercacher, set PHP version, etc.
 
